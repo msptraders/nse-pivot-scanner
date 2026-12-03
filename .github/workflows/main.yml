@@ -19,7 +19,7 @@ jobs:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python nse_pivot_scanner_github.py
       - name: Save state
-        run: |
+        run: python nse_pivot_scanner_v5.py
           git config user.name "scanner-bot"
           git config user.email "bot@scanner.local"
           git add alerted.json || true
