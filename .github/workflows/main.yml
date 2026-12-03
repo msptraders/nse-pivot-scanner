@@ -1,0 +1,27 @@
+name: NSE Pivot Scanner
+
+on:
+  schedule:
+    - cron: '*/5 3-10 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run scanner once
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python nse_pivot_scanner_github.py
+      - name: Save state
+        run: |
+          git config user.name "scanner-bot"
+          git config user.email "bot@scanner.local"
+          git add alerted.json || true
+          git commit -m "update state" || true
+          git push || true
