@@ -1,12 +1,16 @@
 
-# v10 - EXACT WORDING: "RELIANCE has tested monthly BC."
+# v11 - ONCE PER MONTH PER LEVEL (not per day)
+# Rule: INFY tests TC on Dec 3 -> alert once. INFY tests TC again Dec 4, Dec 10, Dec 20 -> NO alert.
+# Next alert for TC only in Jan (when levels recalculate).
+# CPR MUTEX also per month: If INFY tests TC in Dec, BC/CP muted for whole Dec.
 import os, json, time, requests
-from datetime import datetime, date
+from datetime import datetime
 import yfinance as yf
 DISCORD_WEBHOOK = os.getenv("DISCORD_WEBHOOK", "")
 WATCHLIST = ['ADANIENT', 'ADANIPORTS', 'APOLLOHOSP', 'ASIANPAINT', 'AXISBANK', 'BAJAJ-AUTO', 'BAJFINANCE', 'BAJAJFINSV', 'BEL', 'BHARTIARTL', 'BPCL', 'BRITANNIA', 'CIPLA', 'COALINDIA', 'DRREDDY', 'EICHERMOT', 'GRASIM', 'HCLTECH', 'HDFCBANK', 'HDFCLIFE', 'HEROMOTOCO', 'HINDALCO', 'HINDUNILVR', 'ICICIBANK', 'INDUSINDBK', 'INFY', 'ITC', 'JIOFIN', 'JSWSTEEL', 'KOTAKBANK', 'LT', 'M&M', 'MARUTI', 'NESTLEIND', 'NTPC', 'ONGC', 'POWERGRID', 'RELIANCE', 'SBILIFE', 'SBIN', 'SUNPHARMA', 'TATACONSUM', 'TATAMOTORS', 'TATASTEEL', 'TCS', 'TECHM', 'TITAN', 'TRENT', 'ULTRACEMCO', 'WIPRO']
 STATE_FILE = "alerted.json"
-TODAY = str(date.today())
+# Month key: "2026-12" - resets automatically when month changes
+MONTH_KEY = datetime.now().strftime("%Y-%m")
 CPR_GROUP = ['TC','BC','CP']
 def calc(ph, pl, pc):
     cp=(pc+ph+pl)/3; bc=(ph+pl)/2; tc=cp-bc+cp; rng=ph-pl
@@ -30,7 +34,6 @@ def get_live(sym):
 def send(sym, lvl, direction):
     is_up = direction=="UP"
     color = 0x2ECC71 if is_up else 0xE74C3C
-    # YOUR EXACT WORDING
     text = f"{sym} has tested monthly {lvl}."
     embed = {"title": text, "color": color}
     payload = {"username": "MSP Pivot Scanner", "embeds": [embed]}
@@ -49,30 +52,34 @@ for sym in WATCHLIST:
         live=get_live(sym)
         if live is None: continue
         sym_state=state.get(sym, {})
+        # CPR already hit THIS MONTH?
         cpr_hit=None
         for lvl in CPR_GROUP:
-            if sym_state.get(lvl, {}).get("last_alert_date")==TODAY:
+            if sym_state.get(lvl, {}).get("last_alert_month")==MONTH_KEY:
                 cpr_hit=lvl; break
         for lvl in watch:
             price=levels[lvl]
-            e=sym_state.get(lvl, {}); prev_side=e.get("side"); last=e.get("last_alert_date")
+            e=sym_state.get(lvl, {}); prev_side=e.get("side"); last_month=e.get("last_alert_month")
             cur="above" if live>=price else "below"
             if prev_side is None:
-                sym_state[lvl]={"side":cur,"last_alert_date":None}; continue
+                sym_state[lvl]={"side":cur,"last_alert_month":None}; continue
             if cur!=prev_side:
-                if last==TODAY:
-                    sym_state[lvl]={"side":cur,"last_alert_date":last}
+                # ONCE PER MONTH check
+                if last_month==MONTH_KEY:
+                    print(f"{sym} {lvl} crossed again but already alerted in {MONTH_KEY} - SKIPPED")
+                    sym_state[lvl]={"side":cur,"last_alert_month":last_month}
                 elif lvl in CPR_GROUP and cpr_hit is not None:
-                    sym_state[lvl]={"side":cur,"last_alert_date":last}
+                    print(f"{sym} {lvl} crossed but CPR {cpr_hit} already hit in {MONTH_KEY} - SKIPPED")
+                    sym_state[lvl]={"side":cur,"last_alert_month":last_month}
                 else:
                     send(sym, lvl, "UP" if cur=="above" else "DOWN")
-                    sym_state[lvl]={"side":cur,"last_alert_date":TODAY}
+                    sym_state[lvl]={"side":cur,"last_alert_month":MONTH_KEY}
                     if lvl in CPR_GROUP: cpr_hit=lvl
             else:
-                sym_state[lvl]={"side":cur,"last_alert_date":last}
+                sym_state[lvl]={"side":cur,"last_alert_month":last_month}
         state[sym]={k:v for k,v in sym_state.items() if k in watch}
         time.sleep(0.3)
     except Exception as e:
         print(f"Error {sym}: {e}")
 json.dump(state, open(STATE_FILE,"w"))
-print("Done v10")
+print(f"Done v11 - Once per month {MONTH_KEY}")
