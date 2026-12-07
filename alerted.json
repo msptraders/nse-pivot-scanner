@@ -1,0 +1,1902 @@
+{
+  "ADANIENT": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "ADANIPORTS": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "APOLLOHOSP": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "ASIANPAINT": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "AXISBANK": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "BAJAJ-AUTO": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "BAJAJFINSV": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "BAJFINANCE": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "BEL": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "BHARTIARTL": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "BSE": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "CIPLA": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "COALINDIA": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "DRREDDY": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "EICHERMOT": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "ETERNAL": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "GRASIM": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "HCLTECH": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "HDFCBANK": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "HDFCLIFE": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "HINDALCO": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "HINDUNILVR": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "ICICIBANK": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "INDIGO": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "INFY": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "ITC": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "JIOFIN": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "JSWSTEEL": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "KOTAKBANK": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "LT": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "M&M": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "MARUTI": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "MAXHEALTH": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "NESTLEIND": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "NTPC": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "ONGC": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "POWERGRID": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "RELIANCE": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "SBILIFE": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "SBIN": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "SHRIRAMFIN": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "SUNPHARMA": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "TATACONSUM": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "TATASTEEL": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "TCS": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "TECHM": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "TITAN": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "TMPV": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  },
+  "TRENT": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "above"
+    }
+  },
+  "ULTRACEMCO": {
+    "BC": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "CP": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "H3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "L3": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevHigh": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "R125": {
+      "last_alert_month": null,
+      "side": "below"
+    },
+    "S125": {
+      "last_alert_month": null,
+      "side": "above"
+    },
+    "TC": {
+      "last_alert_month": null,
+      "side": "below"
+    }
+  }
+}
