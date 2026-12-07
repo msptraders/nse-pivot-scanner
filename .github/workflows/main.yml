@@ -2,8 +2,15 @@ name: NSE Pivot Scanner
 
 on:
   schedule:
-    - cron: '*/15 3-10 * * 1-5'
+    - cron: '7,22,37,52 3-10 * * 1-5'
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nse-scanner
+  cancel-in-progress: false
 
 jobs:
   scan:
