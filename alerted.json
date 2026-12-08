@@ -13,16 +13,16 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -203,16 +203,16 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -229,8 +229,8 @@
   },
   "BAJAJFINSV": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -241,8 +241,8 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -761,12 +761,12 @@
   },
   "HINDALCO": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -794,7 +794,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     }
   },
   "HINDUNILVR": {
@@ -807,8 +807,8 @@
       "side": "above"
     },
     "H3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -937,8 +937,8 @@
       "side": "above"
     },
     "R125": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -1135,8 +1135,8 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     }
   },
   "M&M": {
@@ -1293,12 +1293,12 @@
   },
   "NTPC": {
     "BC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1411,16 +1411,16 @@
       "side": "above"
     },
     "CP": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1457,8 +1457,8 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1749,12 +1749,12 @@
   },
   "TITAN": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -1782,7 +1782,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     }
   },
   "TMPV": {
@@ -1863,8 +1863,8 @@
   },
   "ULTRACEMCO": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
