@@ -29,8 +29,8 @@
       "side": "below"
     },
     "S125": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "TC": {
       "last_alert_month": null,
@@ -204,7 +204,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -397,8 +397,8 @@
       "side": "above"
     },
     "PrevHigh": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -579,24 +579,24 @@
       "side": "above"
     },
     "H3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
       "side": "above"
     },
     "PrevHigh": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
       "side": "above"
     },
     "R125": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -609,8 +609,8 @@
   },
   "GRASIM": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -808,7 +808,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -1136,7 +1136,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "M&M": {
@@ -1211,8 +1211,8 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     }
   },
   "MAXHEALTH": {
@@ -1287,8 +1287,8 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     }
   },
   "NTPC": {
@@ -1363,14 +1363,14 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     }
   },
   "POWERGRID": {
     "BC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1681,8 +1681,8 @@
       "side": "above"
     },
     "H3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
