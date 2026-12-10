@@ -211,7 +211,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -749,7 +749,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -757,7 +757,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1089,7 +1089,9 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "SMA200_1H": {},
+    "SMA200_1H": {
+      "last_alert_month": "2026-12"
+    },
     "TC": {
       "last_alert_month": "2026-12",
       "side": "below"
@@ -1209,7 +1211,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "MARUTI": {
@@ -1297,7 +1299,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
