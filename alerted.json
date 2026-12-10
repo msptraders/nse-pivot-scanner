@@ -964,7 +964,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
