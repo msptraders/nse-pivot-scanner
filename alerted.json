@@ -814,7 +814,9 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "SMA200_1H": {},
+    "SMA200_1H": {
+      "last_alert_month": "2026-12"
+    },
     "TC": {
       "last_alert_month": null,
       "side": "below"
@@ -964,7 +966,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "S125": {
       "last_alert_month": null,
@@ -1089,8 +1091,8 @@
     },
     "SMA200_1H": {},
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     }
   },
   "KOTAKBANK": {
@@ -1558,7 +1560,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "SHRIRAMFIN": {
@@ -1728,7 +1730,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
