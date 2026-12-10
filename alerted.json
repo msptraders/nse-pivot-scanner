@@ -39,8 +39,8 @@
   },
   "ADANIPORTS": {
     "BC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -204,7 +204,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -443,8 +443,8 @@
       "side": "above"
     },
     "R125": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -621,8 +621,8 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -642,7 +642,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     }
   },
   "HCLTECH": {
@@ -762,7 +762,7 @@
   "HINDALCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -808,7 +808,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1173,8 +1173,8 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     }
   },
   "MARUTI": {
@@ -1370,7 +1370,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1592,7 +1592,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "TATACONSUM": {
@@ -1857,8 +1857,8 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     }
   },
   "ULTRACEMCO": {
