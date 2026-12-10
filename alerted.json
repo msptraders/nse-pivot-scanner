@@ -30,7 +30,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "SMA200_1H": {},
     "TC": {
@@ -748,16 +748,16 @@
       "side": "above"
     },
     "CP": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1092,7 +1092,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "KOTAKBANK": {
@@ -1560,7 +1560,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "SHRIRAMFIN": {
@@ -1638,7 +1638,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "TATACONSUM": {
