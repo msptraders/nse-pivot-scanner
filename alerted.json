@@ -534,8 +534,8 @@
       "side": "above"
     },
     "R125": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "S125": {
       "last_alert_month": null,
@@ -964,7 +964,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -1728,7 +1728,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
