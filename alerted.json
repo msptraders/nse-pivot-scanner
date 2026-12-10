@@ -966,7 +966,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -1092,7 +1092,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "KOTAKBANK": {
@@ -1491,8 +1491,8 @@
       "side": "above"
     },
     "CP": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
