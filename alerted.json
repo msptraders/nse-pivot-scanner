@@ -30,7 +30,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "SMA200_1H": {},
     "TC": {
@@ -45,7 +45,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -71,7 +71,9 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "SMA200_1H": {},
+    "SMA200_1H": {
+      "last_alert_month": "2026-12"
+    },
     "TC": {
       "last_alert_month": null,
       "side": "above"
@@ -1634,7 +1636,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "TATACONSUM": {
