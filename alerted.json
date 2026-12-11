@@ -76,7 +76,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     }
   },
   "APOLLOHOSP": {
@@ -238,7 +238,7 @@
   "BAJAJFINSV": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -529,7 +529,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1881,8 +1881,8 @@
     },
     "SMA200_1H": {},
     "TC": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     }
   },
   "TRENT": {
