@@ -128,8 +128,8 @@
       "side": "above"
     },
     "H3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1400,8 +1400,8 @@
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -1650,7 +1650,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "TATACONSUM": {
