@@ -513,11 +513,11 @@
   "DRREDDY": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -922,8 +922,8 @@
       "side": "above"
     },
     "PrevHigh": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1178,7 +1178,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "M&M": {
@@ -1650,7 +1650,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "TATACONSUM": {
