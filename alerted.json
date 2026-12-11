@@ -1016,7 +1016,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "JIOFIN": {
@@ -1882,7 +1882,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "TRENT": {
