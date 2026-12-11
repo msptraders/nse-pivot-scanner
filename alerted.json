@@ -211,7 +211,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -457,7 +457,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "S125": {
       "last_alert_month": null,
@@ -565,8 +565,8 @@
       "side": "above"
     },
     "PrevHigh": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -796,7 +796,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1014,7 +1014,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "JIOFIN": {
