@@ -636,7 +636,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
