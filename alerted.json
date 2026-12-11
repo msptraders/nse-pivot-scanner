@@ -242,7 +242,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -459,7 +459,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "S125": {
       "last_alert_month": null,
@@ -634,7 +634,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -1570,7 +1570,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "SHRIRAMFIN": {
