@@ -517,7 +517,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -644,7 +644,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1420,7 +1420,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1884,7 +1884,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "TRENT": {
