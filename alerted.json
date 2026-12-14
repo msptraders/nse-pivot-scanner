@@ -90,7 +90,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -98,7 +98,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -334,7 +334,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1401,7 +1401,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
