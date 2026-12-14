@@ -1180,7 +1180,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     }
   },
   "M&M": {
