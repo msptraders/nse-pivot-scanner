@@ -1256,7 +1256,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "MAXHEALTH": {
@@ -1633,7 +1633,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1845,7 +1845,7 @@
     "SMA200_1H": {},
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     }
   },
   "TMPV": {
