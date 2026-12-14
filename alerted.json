@@ -234,7 +234,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     }
   },
   "BAJAJFINSV": {
@@ -790,7 +790,7 @@
   "HINDALCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1065,7 +1065,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1403,7 +1403,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -1894,7 +1894,7 @@
   "TRENT": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
