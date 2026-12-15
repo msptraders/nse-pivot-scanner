@@ -135,12 +135,12 @@ def main():
                     continue
 
                 if current_side != previous_side:
-                    if last_alert_month == MONTH_KEY:
+                    if level in {"PrevHigh", "PrevLow"} and cpr_hit is not None:
+                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already hit in {MONTH_KEY}")
+                    elif last_alert_month == MONTH_KEY:
                         print(f"{symbol} {level}: already alerted in {MONTH_KEY}")
                     elif level in CPR_GROUP and cpr_hit is not None:
                         print(f"{symbol} {level}: muted; CPR {cpr_hit} already alerted in {MONTH_KEY}")
-                    elif level in {"PrevHigh", "PrevLow"} and cpr_hit is not None:
-                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already hit in {MONTH_KEY}")
                     else:
                         direction = "UP" if current_side == "above" else "DOWN"
                         send_alert(symbol, level, direction)
