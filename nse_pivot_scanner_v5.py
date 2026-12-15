@@ -109,6 +109,20 @@ def main():
 
             symbol_state = state.get(symbol, {})
 
+            # Track the developing monthly high/low. Reset when the calendar
+            # month changes or when older state has no stored extrema.
+            stored_month_key = symbol_state.get("month_key")
+            if (
+                stored_month_key != MONTH_KEY
+                or symbol_state.get("month_high") is None
+                or symbol_state.get("month_low") is None
+            ):
+                month_high = live_price
+                month_low = live_price
+            else:
+                month_high = max(float(symbol_state["month_high"]), live_price)
+                month_low = min(float(symbol_state["month_low"]), live_price)
+
             # If any CPR level has alerted this month, all other CPR levels
             # remain muted for this stock until the next calendar month.
             cpr_hit = next(
@@ -135,8 +149,14 @@ def main():
                     continue
 
                 if current_side != previous_side:
-                    if level in {"PrevHigh", "PrevLow"} and cpr_hit is not None:
-                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already hit in {MONTH_KEY}")
+                    if level == "PrevLow" and month_high >= min(
+                        levels["TC"], levels["BC"], levels["CP"]
+                    ):
+                        print(f"{symbol} PrevLow: muted; month high already touched CPR in {MONTH_KEY}")
+                    elif level == "PrevHigh" and month_low <= max(
+                        levels["TC"], levels["BC"], levels["CP"]
+                    ):
+                        print(f"{symbol} PrevHigh: muted; month low already touched CPR in {MONTH_KEY}")
                     elif last_alert_month == MONTH_KEY:
                         print(f"{symbol} {level}: already alerted in {MONTH_KEY}")
                     elif level in CPR_GROUP and cpr_hit is not None:
@@ -153,11 +173,18 @@ def main():
                     "last_alert_month": last_alert_month,
                 }
 
+            # Update developing monthly extrema only after all level checks.
+            month_high = max(month_high, live_price)
+            month_low = min(month_low, live_price)
+
             new_symbol_state = {
                 level: symbol_state[level]
                 for level in ALL_LEVELS
                 if level in symbol_state
             }
+            new_symbol_state["month_high"] = month_high
+            new_symbol_state["month_low"] = month_low
+            new_symbol_state["month_key"] = MONTH_KEY
             state[symbol] = new_symbol_state
             time.sleep(0.3)
 
