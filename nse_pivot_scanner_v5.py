@@ -120,8 +120,10 @@ def main():
                 month_high = live_price
                 month_low = live_price
             else:
-                month_high = max(float(symbol_state["month_high"]), live_price)
-                month_low = min(float(symbol_state["month_low"]), live_price)
+                # Use the prior stored extrema for this run's mute checks.
+                # The current live price is incorporated after all checks.
+                month_high = float(symbol_state["month_high"])
+                month_low = float(symbol_state["month_low"])
 
             # If any CPR level has alerted this month, all other CPR levels
             # remain muted for this stock until the next calendar month.
