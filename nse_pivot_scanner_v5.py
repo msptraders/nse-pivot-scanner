@@ -28,7 +28,6 @@ WATCHLIST = [
 STATE_FILE = "alerted.json"
 CPR_GROUP = {"TC", "BC", "CP"}
 ALL_LEVELS = ["BC", "CP", "TC", "PrevHigh", "PrevLow", "R125", "S125", "H3", "L3"]
-SMA_KEY = "SMA200_1H"
 
 def calculate_levels(prev_high, prev_low, prev_close):
     pivot = (prev_high + prev_low + prev_close) / 3
@@ -71,48 +70,13 @@ def get_live_price(symbol):
         return None
     return float(history["Close"].iloc[-1])
 
-def get_sma200_cross(symbol):
-    # 60 days of 1h candles = enough for 200 SMA.
-    history = yf.Ticker(f"{symbol}.NS").history(period="60d", interval="60m")
-    if len(history) < 203:
-        return None
-
-    closes = history["Close"]
-    sma200 = closes.rolling(200).mean()
-
-    # Use last 2 CLOSED 1h candles.
-    # -1 = live forming candle, -2 = last closed, -3 = previous closed.
-    prev_close = float(closes.iloc[-3])
-    curr_close = float(closes.iloc[-2])
-    prev_sma = float(sma200.iloc[-3])
-    curr_sma = float(sma200.iloc[-2])
-
-    if prev_close < prev_sma and curr_close >= curr_sma:
-        return ("UP", curr_close, curr_sma)
-    if prev_close > prev_sma and curr_close <= curr_sma:
-        return ("DOWN", curr_close, curr_sma)
-    return None
-
 def send_alert(symbol, level, direction):
     title = f"{symbol} has tested monthly {level}."
     embed = {
         "title": title,
         "color": 0x2ECC71 if direction == "UP" else 0xE74C3C,
     }
-    payload = {"username": "MSP Pivot Scanner", "embeds": [embed]}
-    print(title)
-
-    if DISCORD_WEBHOOK:
-        response = requests.post(DISCORD_WEBHOOK, json=payload, timeout=15)
-        response.raise_for_status()
-
-def send_sma_alert(symbol, direction, price, sma_value):
-    title = f"{symbol} has crossed 1H 200 SMA {direction}."
-    embed = {
-        "title": title,
-        "color": 0x2ECC71 if direction == "UP" else 0xE74C3C,
-    }
-    payload = {"username": "MSP Pivot Scanner", "embeds": [embed]}
+    payload = {"username": "MSP Trend Following Scan", "embeds": [embed]}
     print(title)
 
     if DISCORD_WEBHOOK:
@@ -175,6 +139,8 @@ def main():
                         print(f"{symbol} {level}: already alerted in {MONTH_KEY}")
                     elif level in CPR_GROUP and cpr_hit is not None:
                         print(f"{symbol} {level}: muted; CPR {cpr_hit} already alerted in {MONTH_KEY}")
+                    elif level in {"PrevHigh", "PrevLow"} and cpr_hit is not None:
+                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already hit in {MONTH_KEY}")
                     else:
                         direction = "UP" if current_side == "above" else "DOWN"
                         send_alert(symbol, level, direction)
@@ -187,25 +153,11 @@ def main():
                     "last_alert_month": last_alert_month,
                 }
 
-            # --- NEW: 1H 200 SMA cross, only first cross per month ---
-            sma_state = symbol_state.get(SMA_KEY, {})
-            if sma_state.get("last_alert_month") == MONTH_KEY:
-                print(f"{symbol} SMA200_1H: already alerted in {MONTH_KEY}")
-            else:
-                cross = get_sma200_cross(symbol)
-                if cross is not None:
-                    direction, price, sma_value = cross
-                    send_sma_alert(symbol, direction, price, sma_value)
-                    sma_state = {"last_alert_month": MONTH_KEY}
-                symbol_state[SMA_KEY] = sma_state
-
             new_symbol_state = {
                 level: symbol_state[level]
                 for level in ALL_LEVELS
                 if level in symbol_state
             }
-            if SMA_KEY in symbol_state:
-                new_symbol_state[SMA_KEY] = symbol_state[SMA_KEY]
             state[symbol] = new_symbol_state
             time.sleep(0.3)
 
@@ -215,7 +167,7 @@ def main():
     with open(STATE_FILE, "w", encoding="utf-8") as state_file:
         json.dump(state, state_file, indent=2, sort_keys=True)
 
-    print(f"Scanner complete: {MONTH_KEY} IST")
+    print(f"Trend Following Scan complete: {MONTH_KEY} IST")
 
 if __name__ == "__main__":
     main()
