@@ -38,7 +38,7 @@
     },
     "month_high": 2467.39990234375,
     "month_key": "2026-12",
-    "month_low": 2419.5
+    "month_low": 2418.800048828125
   },
   "ADANIPORTS": {
     "BC": {
@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2586.10009765625
+    "month_low": 2585.39990234375
   },
   "AXISBANK": {
     "BC": {
@@ -280,7 +280,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1465.800048828125
+    "month_low": 1463.5
   },
   "HDFCBANK": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1636.699951171875
+    "month_low": 1635.0
   },
   "INDIGO": {
     "BC": {
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1330,7 +1330,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1473,7 +1473,7 @@
     },
     "month_high": 219.0,
     "month_key": "2026-12",
-    "month_low": 214.6199951171875
+    "month_low": 214.60000610351562
   },
   "POWERGRID": {
     "BC": {
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1241.0
+    "month_low": 1239.699951171875
   },
   "SBILIFE": {
     "BC": {
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1076.0999755859375
+    "month_low": 1075.800048828125
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -1888,11 +1888,11 @@
   "TITAN": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
