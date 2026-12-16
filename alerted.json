@@ -38,7 +38,7 @@
     },
     "month_high": 2467.39990234375,
     "month_key": "2026-12",
-    "month_low": 2423.89990234375
+    "month_low": 2421.39990234375
   },
   "ADANIPORTS": {
     "BC": {
@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2608.699951171875
+    "month_low": 2607.89990234375
   },
   "AXISBANK": {
     "BC": {
@@ -571,7 +571,7 @@
     },
     "month_high": 1385.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1369.0
+    "month_low": 1368.800048828125
   },
   "EICHERMOT": {
     "BC": {
@@ -815,7 +815,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 612.0499877929688,
+    "month_high": 612.75,
     "month_key": "2026-12",
     "month_low": 602.1500244140625
   },
@@ -826,7 +826,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1113,7 +1113,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12056.0
+    "month_low": 12046.0
   }
 }
