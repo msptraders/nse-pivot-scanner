@@ -584,7 +584,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -826,7 +826,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1642.5999755859375
+    "month_low": 1641.5
   },
   "INDIGO": {
     "BC": {
@@ -979,7 +979,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 5797.5,
+    "month_high": 5799.5,
     "month_key": "2026-12",
     "month_low": 5743.0
   },
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 211.25999450683594
+    "month_low": 211.11000061035156
   },
   "JSWSTEEL": {
     "BC": {
@@ -1389,7 +1389,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 1317.0999755859375,
+    "month_high": 1319.199951171875,
     "month_key": "2026-12",
     "month_low": 1281.4000244140625
   },
@@ -1473,7 +1473,7 @@
     },
     "month_high": 219.0,
     "month_key": "2026-12",
-    "month_low": 217.5500030517578
+    "month_low": 217.3000030517578
   },
   "POWERGRID": {
     "BC": {
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1249.5999755859375
+    "month_low": 1248.5
   },
   "SBILIFE": {
     "BC": {
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1079.5999755859375
+    "month_low": 1078.5
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -1758,7 +1758,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 1151.0,
+    "month_high": 1153.0999755859375,
     "month_key": "2026-12",
     "month_low": 1143.9000244140625
   },
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 257.6499938964844
+    "month_low": 257.5
   },
   "TRENT": {
     "BC": {
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12105.0
+    "month_low": 12099.0
   }
 }
