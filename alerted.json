@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2601.199951171875
+    "month_low": 2593.60009765625
   },
   "AXISBANK": {
     "BC": {
@@ -280,11 +280,11 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1868.0999755859375
+    "month_low": 1864.0
   },
   "BAJFINANCE": {
     "BC": {
@@ -325,7 +325,7 @@
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
-    "month_low": 1081.800048828125
+    "month_low": 1080.0
   },
   "BEL": {
     "BC": {
@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -346,7 +346,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -366,7 +366,7 @@
     },
     "month_high": 428.0,
     "month_key": "2026-12",
-    "month_low": 424.0
+    "month_low": 423.54998779296875
   },
   "BHARTIARTL": {
     "BC": {
@@ -530,7 +530,7 @@
     },
     "month_high": 387.5,
     "month_key": "2026-12",
-    "month_low": 385.6000061035156
+    "month_low": 384.0
   },
   "DRREDDY": {
     "BC": {
@@ -571,7 +571,7 @@
     },
     "month_high": 1385.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1366.800048828125
+    "month_low": 1356.800048828125
   },
   "EICHERMOT": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1641.5
+    "month_low": 1639.199951171875
   },
   "INDIGO": {
     "BC": {
@@ -1063,7 +1063,7 @@
     },
     "month_high": 300.5,
     "month_key": "2026-12",
-    "month_low": 298.29998779296875
+    "month_low": 298.25
   },
   "JIOFIN": {
     "BC": {
@@ -1473,7 +1473,7 @@
     },
     "month_high": 219.0,
     "month_key": "2026-12",
-    "month_low": 216.92999267578125
+    "month_low": 216.0
   },
   "POWERGRID": {
     "BC": {
@@ -1654,7 +1654,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2566.199951171875
+    "month_low": 2565.699951171875
   },
   "TECHM": {
     "BC": {
@@ -2011,7 +2011,7 @@
   "ULTRACEMCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12028.0
+    "month_low": 12017.0
   }
 }
