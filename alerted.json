@@ -243,7 +243,7 @@
     },
     "month_high": 10760.0,
     "month_key": "2026-12",
-    "month_low": 10487.0
+    "month_low": 10485.0
   },
   "BAJAJFINSV": {
     "BC": {
@@ -364,7 +364,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 426.75,
+    "month_high": 427.5,
     "month_key": "2026-12",
     "month_low": 424.0
   },
@@ -448,7 +448,7 @@
     },
     "month_high": 4110.2998046875,
     "month_key": "2026-12",
-    "month_low": 4042.0
+    "month_low": 4040.5
   },
   "CIPLA": {
     "BC": {
@@ -535,7 +535,7 @@
   "DRREDDY": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1473.699951171875
+    "month_low": 1473.0
   },
   "HDFCBANK": {
     "BC": {
@@ -1225,7 +1225,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 4348.89990234375,
+    "month_high": 4353.5,
     "month_key": "2026-12",
     "month_low": 4176.2001953125
   },
@@ -1389,7 +1389,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 1306.5,
+    "month_high": 1309.9000244140625,
     "month_key": "2026-12",
     "month_low": 1281.4000244140625
   },
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1091.800048828125
+    "month_low": 1089.9000244140625
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -1678,7 +1678,7 @@
     },
     "month_high": 899.4000244140625,
     "month_key": "2026-12",
-    "month_low": 892.9500122070312
+    "month_low": 889.7999877929688
   },
   "SUNPHARMA": {
     "BC": {
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2588.10009765625
+    "month_low": 2585.699951171875
   },
   "TECHM": {
     "BC": {
@@ -2006,7 +2006,7 @@
     },
     "month_high": 3199.300048828125,
     "month_key": "2026-12",
-    "month_low": 3113.0
+    "month_low": 3112.0
   },
   "ULTRACEMCO": {
     "BC": {
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12141.0
+    "month_low": 12128.0
   }
 }
