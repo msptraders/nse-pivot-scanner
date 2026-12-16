@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1869.0999755859375
+    "month_low": 1868.0999755859375
   },
   "BAJFINANCE": {
     "BC": {
@@ -528,7 +528,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 387.1000061035156,
+    "month_high": 387.5,
     "month_key": "2026-12",
     "month_low": 385.6000061035156
   },
@@ -539,7 +539,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -715,7 +715,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1467.5
+    "month_low": 1466.699951171875
   },
   "HDFCBANK": {
     "BC": {
@@ -826,7 +826,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -879,7 +879,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1199,7 +1199,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": "2026-12",
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12073.0
+    "month_low": 12056.0
   }
 }
