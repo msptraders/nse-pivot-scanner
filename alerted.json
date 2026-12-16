@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1884.199951171875
+    "month_low": 1882.5
   },
   "BAJFINANCE": {
     "BC": {
@@ -364,7 +364,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 427.5,
+    "month_high": 428.0,
     "month_key": "2026-12",
     "month_low": 424.0
   },
@@ -405,7 +405,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 2016.0,
+    "month_high": 2018.699951171875,
     "month_key": "2026-12",
     "month_low": 2005.800048828125
   },
@@ -448,7 +448,7 @@
     },
     "month_high": 4110.2998046875,
     "month_key": "2026-12",
-    "month_low": 4040.5
+    "month_low": 4040.199951171875
   },
   "CIPLA": {
     "BC": {
@@ -539,7 +539,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -584,7 +584,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1473.0
+    "month_low": 1471.5999755859375
   },
   "HDFCBANK": {
     "BC": {
@@ -1022,7 +1022,7 @@
     },
     "month_high": 1185.0,
     "month_key": "2026-12",
-    "month_low": 1128.699951171875
+    "month_low": 1125.0999755859375
   },
   "ITC": {
     "BC": {
@@ -1389,7 +1389,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 1309.9000244140625,
+    "month_high": 1313.4000244140625,
     "month_key": "2026-12",
     "month_low": 1281.4000244140625
   },
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1256.699951171875
+    "month_low": 1256.0
   },
   "SBILIFE": {
     "BC": {
@@ -1678,7 +1678,7 @@
     },
     "month_high": 899.4000244140625,
     "month_key": "2026-12",
-    "month_low": 889.7999877929688
+    "month_low": 887.3499755859375
   },
   "SUNPHARMA": {
     "BC": {
@@ -1758,7 +1758,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 1149.300048828125,
+    "month_high": 1150.199951171875,
     "month_key": "2026-12",
     "month_low": 1143.9000244140625
   },
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2585.699951171875
+    "month_low": 2580.0
   },
   "TECHM": {
     "BC": {
