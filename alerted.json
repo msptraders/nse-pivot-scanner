@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2591.5
+    "month_low": 2586.10009765625
   },
   "AXISBANK": {
     "BC": {
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1438.199951171875
+    "month_low": 1435.5
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1862.699951171875
+    "month_low": 1859.5
   },
   "BAJFINANCE": {
     "BC": {
@@ -321,11 +321,11 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
-    "month_low": 1080.0
+    "month_low": 1078.4000244140625
   },
   "BEL": {
     "BC": {
@@ -366,7 +366,7 @@
     },
     "month_high": 428.0,
     "month_key": "2026-12",
-    "month_low": 423.5
+    "month_low": 422.45001220703125
   },
   "BHARTIARTL": {
     "BC": {
@@ -530,7 +530,7 @@
     },
     "month_high": 387.5,
     "month_key": "2026-12",
-    "month_low": 383.3999938964844
+    "month_low": 383.1000061035156
   },
   "DRREDDY": {
     "BC": {
@@ -567,7 +567,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1385.5999755859375,
     "month_key": "2026-12",
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1466.4000244140625
+    "month_low": 1465.800048828125
   },
   "HDFCBANK": {
     "BC": {
@@ -774,7 +774,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 877.2999877929688,
+    "month_high": 880.0,
     "month_key": "2026-12",
     "month_low": 869.6500244140625
   },
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2174.300048828125
+    "month_low": 2172.699951171875
   },
   "ICICIBANK": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1639.199951171875
+    "month_low": 1636.699951171875
   },
   "INDIGO": {
     "BC": {
@@ -1063,7 +1063,7 @@
     },
     "month_high": 300.5,
     "month_key": "2026-12",
-    "month_low": 298.25
+    "month_low": 298.0
   },
   "JIOFIN": {
     "BC": {
@@ -1464,8 +1464,8 @@
       "side": "below"
     },
     "S125": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1473,7 +1473,7 @@
     },
     "month_high": 219.0,
     "month_key": "2026-12",
-    "month_low": 215.6199951171875
+    "month_low": 214.6199951171875
   },
   "POWERGRID": {
     "BC": {
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1246.5999755859375
+    "month_low": 1241.0
   },
   "SBILIFE": {
     "BC": {
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1078.0999755859375
+    "month_low": 1076.0999755859375
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 12012.0
+    "month_low": 11988.0
   }
 }
