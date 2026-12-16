@@ -584,7 +584,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -979,7 +979,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 5803.0,
+    "month_high": 5810.0,
     "month_key": "2026-12",
     "month_low": 5743.0
   },
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2070.10009765625,
+    "month_high": 2077.800048828125,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2569.0
+    "month_low": 2566.199951171875
   },
   "TECHM": {
     "BC": {
@@ -1920,7 +1920,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
