@@ -651,14 +651,14 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 412.3500061035156,
+    "month_high": 412.3999938964844,
     "month_key": "2026-12",
     "month_low": 402.3999938964844
   },
   "GRASIM": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1059,7 +1059,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 303.3999938964844,
     "month_key": "2026-12",
@@ -1572,7 +1572,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
