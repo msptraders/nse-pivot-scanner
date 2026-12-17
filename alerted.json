@@ -321,7 +321,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
@@ -346,7 +346,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -543,7 +543,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1061,7 +1061,7 @@
       "last_alert_month": "2026-12",
       "side": "below"
     },
-    "month_high": 300.5,
+    "month_high": 303.0,
     "month_key": "2026-12",
     "month_low": 292.8999938964844
   },
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2493.0
+    "month_low": 2490.199951171875
   },
   "TECHM": {
     "BC": {
@@ -2011,7 +2011,7 @@
   "ULTRACEMCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
