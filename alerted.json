@@ -63,7 +63,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -321,7 +321,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
@@ -405,7 +405,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 2035.0,
+    "month_high": 2036.9000244140625,
     "month_key": "2026-12",
     "month_low": 2000.5
   },
@@ -658,7 +658,7 @@
   "GRASIM": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2090.800048828125,
+    "month_high": 2091.800048828125,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2504.0
+    "month_low": 2500.0
   },
   "TECHM": {
     "BC": {
