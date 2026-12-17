@@ -444,7 +444,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 4110.2998046875,
     "month_key": "2026-12",
@@ -858,7 +858,7 @@
     },
     "month_high": 932.7999877929688,
     "month_key": "2026-12",
-    "month_low": 915.7000122070312
+    "month_low": 911.6500244140625
   },
   "HINDUNILVR": {
     "BC": {
@@ -1121,7 +1121,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1321,8 +1321,8 @@
       "side": "above"
     },
     "H3": {
-      "last_alert_month": null,
-      "side": "below"
+      "last_alert_month": "2026-12",
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1348,7 +1348,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 1126.5999755859375,
+    "month_high": 1129.9000244140625,
     "month_key": "2026-12",
     "month_low": 1095.0
   },
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1232.5999755859375
+    "month_low": 1231.0999755859375
   },
   "SBILIFE": {
     "BC": {
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2083.89990234375,
+    "month_high": 2088.0,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
@@ -1982,7 +1982,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -2004,7 +2004,7 @@
       "last_alert_month": "2026-12",
       "side": "below"
     },
-    "month_high": 3199.39990234375,
+    "month_high": 3216.199951171875,
     "month_key": "2026-12",
     "month_low": 3112.0
   },
