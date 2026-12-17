@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1814.5999755859375
+    "month_low": 1812.300048828125
   },
   "APOLLOHOSP": {
     "BC": {
@@ -405,7 +405,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 2021.5999755859375,
+    "month_high": 2023.699951171875,
     "month_key": "2026-12",
     "month_low": 2000.5
   },
@@ -694,7 +694,7 @@
     },
     "month_high": 3160.699951171875,
     "month_key": "2026-12",
-    "month_low": 3089.199951171875
+    "month_low": 3081.10009765625
   },
   "HCLTECH": {
     "BC": {
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 11931.0
+    "month_low": 11930.0
   }
 }
