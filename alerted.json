@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1429.0999755859375
+    "month_low": 1428.5
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -1039,7 +1039,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1920,7 +1920,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
