@@ -63,7 +63,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -118,7 +118,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 9631.5,
+    "month_high": 9637.0,
     "month_key": "2026-12",
     "month_low": 9414.0
   },
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1432.0
+    "month_low": 1430.0999755859375
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -346,7 +346,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -405,7 +405,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 2031.699951171875,
+    "month_high": 2035.0,
     "month_key": "2026-12",
     "month_low": 2000.5
   },
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1594,7 +1594,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 1832.699951171875,
+    "month_high": 1838.5,
     "month_key": "2026-12",
     "month_low": 1774.0
   },
