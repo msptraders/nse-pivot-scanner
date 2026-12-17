@@ -38,7 +38,7 @@
     },
     "month_high": 2467.39990234375,
     "month_key": "2026-12",
-    "month_low": 2392.0
+    "month_low": 2391.10009765625
   },
   "ADANIPORTS": {
     "BC": {
@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1816.199951171875
+    "month_low": 1816.0
   },
   "APOLLOHOSP": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1850.4000244140625
+    "month_low": 1847.5
   },
   "BAJFINANCE": {
     "BC": {
@@ -366,7 +366,7 @@
     },
     "month_high": 428.0,
     "month_key": "2026-12",
-    "month_low": 421.79998779296875
+    "month_low": 421.0
   },
   "BHARTIARTL": {
     "BC": {
@@ -444,7 +444,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 4110.2998046875,
     "month_key": "2026-12",
@@ -535,11 +535,11 @@
   "DRREDDY": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -567,7 +567,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1385.5999755859375,
     "month_key": "2026-12",
@@ -858,7 +858,7 @@
     },
     "month_high": 932.7999877929688,
     "month_key": "2026-12",
-    "month_low": 917.2999877929688
+    "month_low": 915.7000122070312
   },
   "HINDUNILVR": {
     "BC": {
@@ -1063,7 +1063,7 @@
     },
     "month_high": 300.5,
     "month_key": "2026-12",
-    "month_low": 293.6499938964844
+    "month_low": 293.1499938964844
   },
   "JIOFIN": {
     "BC": {
@@ -1970,7 +1970,7 @@
   "TRENT": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -2004,7 +2004,7 @@
       "last_alert_month": "2026-12",
       "side": "below"
     },
-    "month_high": 3199.300048828125,
+    "month_high": 3199.39990234375,
     "month_key": "2026-12",
     "month_low": 3112.0
   },
