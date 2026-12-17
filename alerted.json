@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1438.5999755859375
+    "month_low": 1437.5
   },
   "HDFCBANK": {
     "BC": {
@@ -1061,7 +1061,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 303.25,
+    "month_high": 303.3999938964844,
     "month_key": "2026-12",
     "month_low": 292.8999938964844
   },
@@ -2011,7 +2011,7 @@
   "ULTRACEMCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
