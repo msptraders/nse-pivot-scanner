@@ -38,7 +38,7 @@
     },
     "month_high": 2467.39990234375,
     "month_key": "2026-12",
-    "month_low": 2405.0
+    "month_low": 2392.0
   },
   "ADANIPORTS": {
     "BC": {
@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1820.699951171875
+    "month_low": 1816.199951171875
   },
   "APOLLOHOSP": {
     "BC": {
@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2543.699951171875
+    "month_low": 2539.89990234375
   },
   "AXISBANK": {
     "BC": {
@@ -243,7 +243,7 @@
     },
     "month_high": 10760.0,
     "month_key": "2026-12",
-    "month_low": 10347.0
+    "month_low": 10329.0
   },
   "BAJAJFINSV": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1854.9000244140625
+    "month_low": 1850.4000244140625
   },
   "BAJFINANCE": {
     "BC": {
@@ -325,7 +325,7 @@
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
-    "month_low": 1072.0999755859375
+    "month_low": 1070.9000244140625
   },
   "BEL": {
     "BC": {
@@ -407,7 +407,7 @@
     },
     "month_high": 2020.800048828125,
     "month_key": "2026-12",
-    "month_low": 2003.9000244140625
+    "month_low": 2000.5
   },
   "BSE": {
     "BC": {
@@ -443,12 +443,12 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "month_high": 4110.2998046875,
     "month_key": "2026-12",
-    "month_low": 3966.699951171875
+    "month_low": 3951.300048828125
   },
   "CIPLA": {
     "BC": {
@@ -539,7 +539,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -567,7 +567,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1385.5999755859375,
     "month_key": "2026-12",
@@ -653,7 +653,7 @@
     },
     "month_high": 412.3500061035156,
     "month_key": "2026-12",
-    "month_low": 402.5
+    "month_low": 402.3999938964844
   },
   "GRASIM": {
     "BC": {
@@ -694,7 +694,7 @@
     },
     "month_high": 3160.699951171875,
     "month_key": "2026-12",
-    "month_low": 3105.60009765625
+    "month_low": 3093.0
   },
   "HCLTECH": {
     "BC": {
@@ -817,7 +817,7 @@
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 601.5999755859375
+    "month_low": 599.8499755859375
   },
   "HINDALCO": {
     "BC": {
@@ -858,7 +858,7 @@
     },
     "month_high": 932.7999877929688,
     "month_key": "2026-12",
-    "month_low": 921.25
+    "month_low": 917.2999877929688
   },
   "HINDUNILVR": {
     "BC": {
@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5644.5
+    "month_low": 5627.0
   },
   "INFY": {
     "BC": {
@@ -1063,7 +1063,7 @@
     },
     "month_high": 300.5,
     "month_key": "2026-12",
-    "month_low": 294.79998779296875
+    "month_low": 293.6499938964844
   },
   "JIOFIN": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 209.4199981689453
+    "month_low": 208.58999633789062
   },
   "JSWSTEEL": {
     "BC": {
@@ -1120,8 +1120,8 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1145,7 +1145,7 @@
     },
     "month_high": 1325.699951171875,
     "month_key": "2026-12",
-    "month_low": 1302.4000244140625
+    "month_low": 1296.0999755859375
   },
   "KOTAKBANK": {
     "BC": {
@@ -1268,7 +1268,7 @@
     },
     "month_high": 3534.0,
     "month_key": "2026-12",
-    "month_low": 3429.0
+    "month_low": 3415.89990234375
   },
   "MARUTI": {
     "BC": {
@@ -1309,7 +1309,7 @@
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
-    "month_low": 13371.0
+    "month_low": 13321.0
   },
   "MAXHEALTH": {
     "BC": {
@@ -1432,7 +1432,7 @@
     },
     "month_high": 321.1000061035156,
     "month_key": "2026-12",
-    "month_low": 316.54998779296875
+    "month_low": 315.75
   },
   "ONGC": {
     "BC": {
@@ -1555,7 +1555,7 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1236.699951171875
+    "month_low": 1232.5999755859375
   },
   "SBILIFE": {
     "BC": {
@@ -1678,7 +1678,7 @@
     },
     "month_high": 899.4000244140625,
     "month_key": "2026-12",
-    "month_low": 872.0
+    "month_low": 866.9000244140625
   },
   "SUNPHARMA": {
     "BC": {
@@ -1924,7 +1924,7 @@
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
-    "month_low": 4691.60009765625
+    "month_low": 4686.2998046875
   },
   "TMPV": {
     "BC": {
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 254.5
+    "month_low": 253.0
   },
   "TRENT": {
     "BC": {
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 11943.0
+    "month_low": 11931.0
   }
 }
