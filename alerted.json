@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1428.5
+    "month_low": 1427.199951171875
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -321,7 +321,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
@@ -346,7 +346,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -658,7 +658,7 @@
   "GRASIM": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1810,7 +1810,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2516.89990234375
+    "month_low": 2516.800048828125
   },
   "TECHM": {
     "BC": {
