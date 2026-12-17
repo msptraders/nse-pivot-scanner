@@ -321,7 +321,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2088.0,
+    "month_high": 2090.800048828125,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
@@ -1817,8 +1817,8 @@
       "side": "below"
     },
     "L3": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2516.800048828125
+    "month_low": 2509.5
   },
   "TECHM": {
     "BC": {
@@ -2011,7 +2011,7 @@
   "ULTRACEMCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
