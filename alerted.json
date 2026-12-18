@@ -156,12 +156,12 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2539.800048828125
+    "month_low": 2525.300048828125
   },
   "AXISBANK": {
     "BC": {
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1423.5
+    "month_low": 1421.800048828125
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -366,7 +366,7 @@
     },
     "month_high": 428.0,
     "month_key": "2026-12",
-    "month_low": 420.0
+    "month_low": 419.8999938964844
   },
   "BHARTIARTL": {
     "BC": {
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1422.699951171875
+    "month_low": 1422.4000244140625
   },
   "HDFCBANK": {
     "BC": {
@@ -817,7 +817,7 @@
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 599.8499755859375
+    "month_low": 598.0999755859375
   },
   "HINDALCO": {
     "BC": {
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2159.10009765625
+    "month_low": 2141.39990234375
   },
   "ICICIBANK": {
     "BC": {
@@ -1564,7 +1564,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1654,7 +1654,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1155.699951171875,
     "month_key": "2026-12",
-    "month_low": 1141.199951171875
+    "month_low": 1140.9000244140625
   },
   "TATASTEEL": {
     "BC": {
@@ -1806,7 +1806,7 @@
   "TCS": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": "2026-12",
@@ -1924,7 +1924,7 @@
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
-    "month_low": 4681.2001953125
+    "month_low": 4679.60009765625
   },
   "TMPV": {
     "BC": {
