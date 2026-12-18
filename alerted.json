@@ -280,7 +280,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
@@ -446,7 +446,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 4311.10009765625,
+    "month_high": 4312.0,
     "month_key": "2026-12",
     "month_low": 3934.699951171875
   },
@@ -774,7 +774,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 881.8499755859375,
+    "month_high": 882.0999755859375,
     "month_key": "2026-12",
     "month_low": 860.2000122070312
   },
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2166.10009765625,
+    "month_high": 2167.89990234375,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
