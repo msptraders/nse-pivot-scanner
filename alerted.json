@@ -436,7 +436,7 @@
     },
     "R125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "S125": {
       "last_alert_month": null,
@@ -446,7 +446,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 4242.0,
+    "month_high": 4255.0,
     "month_key": "2026-12",
     "month_low": 3934.699951171875
   },
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -856,7 +856,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 932.7999877929688,
+    "month_high": 933.2999877929688,
     "month_key": "2026-12",
     "month_low": 911.6500244140625
   },
@@ -1348,7 +1348,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 1133.699951171875,
+    "month_high": 1136.0999755859375,
     "month_key": "2026-12",
     "month_low": 1095.0
   },
@@ -1512,7 +1512,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 267.8999938964844,
+    "month_high": 268.3500061035156,
     "month_key": "2026-12",
     "month_low": 261.79998779296875
   },
@@ -1678,7 +1678,7 @@
     },
     "month_high": 899.4000244140625,
     "month_key": "2026-12",
-    "month_low": 866.9000244140625
+    "month_low": 865.5499877929688
   },
   "SUNPHARMA": {
     "BC": {
