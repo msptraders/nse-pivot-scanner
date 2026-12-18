@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2539.89990234375
+    "month_low": 2539.800048828125
   },
   "AXISBANK": {
     "BC": {
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1427.199951171875
+    "month_low": 1423.5
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -366,7 +366,7 @@
     },
     "month_high": 428.0,
     "month_key": "2026-12",
-    "month_low": 420.54998779296875
+    "month_low": 420.0
   },
   "BHARTIARTL": {
     "BC": {
@@ -428,7 +428,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -444,9 +444,9 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
-    "month_high": 4110.2998046875,
+    "month_high": 4154.0,
     "month_key": "2026-12",
     "month_low": 3934.699951171875
   },
@@ -528,7 +528,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 387.5,
+    "month_high": 388.04998779296875,
     "month_key": "2026-12",
     "month_low": 382.6499938964844
   },
@@ -543,7 +543,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1437.5
+    "month_low": 1422.699951171875
   },
   "HDFCBANK": {
     "BC": {
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2161.60009765625
+    "month_low": 2159.10009765625
   },
   "ICICIBANK": {
     "BC": {
@@ -976,12 +976,12 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5627.0
+    "month_low": 5477.5
   },
   "INFY": {
     "BC": {
@@ -1022,7 +1022,7 @@
     },
     "month_high": 1185.0,
     "month_key": "2026-12",
-    "month_low": 1097.800048828125
+    "month_low": 1092.0999755859375
   },
   "ITC": {
     "BC": {
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1654,7 +1654,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1806,7 +1806,7 @@
   "TCS": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": "2026-12",
@@ -1842,7 +1842,7 @@
     },
     "month_high": 2640.60009765625,
     "month_key": "2026-12",
-    "month_low": 2487.5
+    "month_low": 2477.60009765625
   },
   "TECHM": {
     "BC": {
@@ -1924,7 +1924,7 @@
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
-    "month_low": 4686.2998046875
+    "month_low": 4681.2001953125
   },
   "TMPV": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1982,7 +1982,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -2011,7 +2011,7 @@
   "ULTRACEMCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
