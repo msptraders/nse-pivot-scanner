@@ -157,7 +157,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1421.800048828125
+    "month_low": 1419.9000244140625
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -730,12 +730,12 @@
       "side": "above"
     },
     "TC": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1422.4000244140625
+    "month_low": 1417.5
   },
   "HDFCBANK": {
     "BC": {
@@ -817,12 +817,12 @@
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 598.0999755859375
+    "month_low": 597.0499877929688
   },
   "HINDALCO": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2141.39990234375
+    "month_low": 2137.39990234375
   },
   "ICICIBANK": {
     "BC": {
@@ -1717,7 +1717,7 @@
       "last_alert_month": "2026-12",
       "side": "above"
     },
-    "month_high": 2091.800048828125,
+    "month_high": 2098.39990234375,
     "month_key": "2026-12",
     "month_low": 1987.5999755859375
   },
@@ -1924,7 +1924,7 @@
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
-    "month_low": 4679.60009765625
+    "month_low": 4678.89990234375
   },
   "TMPV": {
     "BC": {
@@ -1970,7 +1970,7 @@
   "TRENT": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
